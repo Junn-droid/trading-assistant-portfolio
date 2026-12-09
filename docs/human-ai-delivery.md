@@ -10,6 +10,8 @@ The Project Owner and both AI roles worked from one approved baseline. A stage h
 
 The separation between implementation and review mattered in D1. The reviewer examined a specific candidate and raised a recovery concern. Codex corrected the issue and supplied evidence for the changed behavior. The reviewer assessed the revision before the Owner made the acceptance and release decisions.
 
+In D2, independent review identified a gap before a local data upgrade. Codex corrected it and ran focused recovery checks and the full regression. The reviewer assessed the revised candidate and its evidence. The Owner accepted the stage with follow-up and authorized internal release, then the released version was independently verified.
+
 ## Stage gates
 
 | Gate | What the project checked |

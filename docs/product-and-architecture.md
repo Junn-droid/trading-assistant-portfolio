@@ -12,18 +12,18 @@ The product goal is to help a user maintain a set of securities to monitor and r
 
 ## System boundaries
 
-D1 established the coordination and persistence foundation. D2 added synthetic rule processing as an engineering candidate. The diagram shows module responsibilities at those milestones.
+D1 established the coordination and persistence foundation. D2 added rule evaluation and application state integration using synthetic observations. It also established a verified local recovery point before an upgrade can change stored data.
 
 ```mermaid
 flowchart LR
     Config["Synthetic monitoring configuration"] --> App["Application coordination · D1"]
     App --> State["Local state and recovery · D1"]
-    Input["Synthetic observations · D2 candidate"] --> App
-    App --> Rules["Rule evaluation · D2 candidate"]
+    Input["Synthetic observations · D2"] --> App
+    App --> Rules["Rule evaluation · D2"]
     Rules --> App
-    App --> Result["Synthetic evaluation results · D2 candidate"]
+    App --> Result["Synthetic evaluation results · D2"]
 ```
 
 The design keeps rule calculation separate from state persistence. Calculation can be checked against fixed synthetic expectations. Application-level tests then cover how results and state behave when data changes, a save is interrupted, or the application reopens. The recovery evidence covers process interruptions and recovery from validated local backups in the tested environment.
 
-[Read the D1 case study](../case-studies/d1-engineering-foundation.md)
+[Read the D1 case study](../case-studies/d1-engineering-foundation.md) · [Read the D2 case study](../case-studies/d2-rule-engine.md)
