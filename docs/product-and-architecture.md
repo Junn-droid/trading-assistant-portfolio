@@ -12,7 +12,7 @@ The product goal is to help a user maintain a set of securities to monitor and r
 
 ## System boundaries
 
-D1 established the coordination and persistence foundation. D2 added rule evaluation and application state integration using synthetic observations. It also established a verified local recovery point before an upgrade can change stored data.
+D1 established the coordination and persistence foundation. D2 added rule evaluation using synthetic observations and verified a local recovery point before stored data could be upgraded. D3 added non-blocking desktop notifications and a daily review. In the revised delivery contract, committed events become visible in review even while a notification is waiting for space.
 
 ```mermaid
 flowchart LR
@@ -21,9 +21,13 @@ flowchart LR
     Input["Synthetic observations · D2"] --> App
     App --> Rules["Rule evaluation · D2"]
     Rules --> App
-    App --> Result["Synthetic evaluation results · D2"]
+    App --> Delivery["Event delivery and review · D3"]
+    Delivery --> Review["Daily review"]
+    Delivery --> Notification["Desktop notifications"]
 ```
 
 The design keeps rule calculation separate from state persistence. Calculation can be checked against fixed synthetic expectations. Application-level tests then cover how results and state behave when data changes, a save is interrupted, or the application reopens. The recovery evidence covers process interruptions and recovery from validated local backups in the tested environment.
 
-[Read the D1 case study](../case-studies/d1-engineering-foundation.md) · [Read the D2 case study](../case-studies/d2-rule-engine.md)
+The D3 business revision affected configuration storage, evaluation and delivery. Native Windows tests exercised the updated workflow, interruption recovery and preservation of existing records. Controlled release superseded the applicable business and technical baselines while retaining historical versions.
+
+[Read the D1 case study](../case-studies/d1-engineering-foundation.md) · [Read the D2 case study](../case-studies/d2-rule-engine.md) · [Read the D3 stage case](../case-studies/d3-alert-service-and-daily-review.md) · [Read the cross-module case](../case-studies/d3-cross-module-business-change.md)

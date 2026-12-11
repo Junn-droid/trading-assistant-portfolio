@@ -12,6 +12,10 @@ The separation between implementation and review mattered in D1. The reviewer ex
 
 In D2, independent review identified a gap before a local data upgrade. Codex corrected it and ran focused recovery checks and the full regression. The reviewer assessed the revised candidate and its evidence. The Owner accepted the stage with follow-up and authorized internal release, then the released version was independently verified.
 
+In D3, hands-on demonstrations exposed usability trade-offs and a gap in event visibility. The Owner directed five design iterations and approved a revised delivery contract. A separate business decision affected earlier persistence and rule-evaluation work, so Codex assessed migration, historical data and regression together. The reviewer reported a conditional pass in the final corrective cycle. Focused remediation and re-review cleared the condition before final acceptance and release.
+
+Routine portfolio updates use the existing disclosure delegation. The review role prepares and assesses the public material, and the implementation role publishes and verifies the update. Material disclosure changes remain an Owner decision.
+
 ## Stage gates
 
 | Gate | What the project checked |
