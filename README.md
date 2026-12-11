@@ -19,9 +19,9 @@ The third milestone brought those components into a desktop alert and daily revi
 | Project setup | Accepted and closed with follow-up | Approved requirements, architecture and governance baselines, plus a development readiness review |
 | D1 · Engineering foundation | Accepted, internally released and closed with follow-up | Synthetic configuration and persistence workflows, Windows recovery tests, and a completed review and correction cycle |
 | D2 · Rule engine | Accepted, internally released and closed with follow-up | Synthetic rule evaluation and state integration, validated recovery before upgrade, and independent release verification |
-| D3 · Alert service and daily review | Accepted with follow-up, internally released and independently verified | Native Windows demonstrations, five feedback-driven design iterations, recovery-tested data migration, and verified baseline supersession |
+| D3 · Alert service and daily review | Accepted with follow-up, internally released, independently verified, and formally closed with follow-up on 11 December 2026 | Native Windows demonstrations, five feedback-driven design iterations, recovery-tested data migration, and verified baseline supersession |
 
-*D3 release status verified on 11 December 2026. Consolidated closeout is in progress. Test results are from synthetic engineering scenarios.*
+*D3 release and consolidated closeout were verified on 11 December 2026. Test results are from synthetic engineering scenarios.*
 
 - [Product and architecture](docs/product-and-architecture.md)
 - [Human–AI delivery and stage gates](docs/human-ai-delivery.md)

@@ -7,7 +7,7 @@
 | Project setup | Owner accepted and formally closed with follow-up | A versioned business and architecture baseline, delivery governance, and readiness for the first implementation stage |
 | D1 · Engineering foundation | Owner accepted, internally released and formally closed with follow-up | Synthetic configuration and persistence workflows, a completed correction and independent re-review, and verification of the released version |
 | D2 · Rule engine | Owner accepted, internally released and formally closed with follow-up on 9 December 2026 | Synthetic rule evaluation and state integration, pre-upgrade recovery protection, independent re-review and release verification |
-| D3 · Alert service and daily review | Owner accepted with follow-up, internally released and independently verified on 11 December 2026 | Windows product demonstration, controlled migration and baseline supersession, candidate and release verification. Consolidated closeout in progress |
+| D3 · Alert service and daily review | Accepted with follow-up, internally released, independently verified, and formally closed with follow-up on 11 December 2026 | Windows product demonstration, controlled migration and baseline supersession, and candidate and release verification |
 
 ## Selected D1 evidence
 

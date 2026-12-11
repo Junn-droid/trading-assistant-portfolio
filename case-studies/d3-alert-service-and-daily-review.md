@@ -11,7 +11,7 @@ D3 built on the engineering foundation and rule evaluation delivered in D1 and D
 | Cross-module business change | Assessed impacts on previously delivered storage and calculation components as well as D3. Protected historical records, verified a non-destructive migration and retested recovery and regression. |
 | Candidate and release review | Tracked four corrective findings, cleared the remaining review condition, and independently reviewed the final presentation-only increment. The Owner accepted D3 with follow-up. |
 
-The approved internal release was independently verified on 11 December 2026. Updated business and technical baselines took effect through controlled supersession. Consolidated closeout is in progress.
+D3 was accepted with follow-up, internally released, independently verified, and formally closed with follow-up on 11 December 2026. Updated business and technical baselines took effect through controlled supersession.
 
 The synthetic evidence covers the desktop workflow and tested recovery cases. Longer-duration use, physical display transitions, target-device conditions and concurrent operation with a brokerage client remain follow-up. Live brokerage integration and production readiness are outside the evidence described here.
 
