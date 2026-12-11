@@ -16,4 +16,12 @@ The final presentation-only refinement grouped the synthetic demonstration param
 
 Each iteration retained its before-and-after observations and test evidence. The selective type and layout reversions were made within development candidates, and the formal release lineage progressed forward. The visibility and footprint comparisons describe the measured synthetic scenarios on the tested desktop.
 
+The first iteration passed the engineering checks while leaving a product problem for the Owner to identify in use. Later demonstrations separated two concerns: interruption from notification size and information density in the review. The interim confirmations applied to the design choices the Owner had observed. Final acceptance followed the targeted engineering and independent review of the completed candidate.
+
+| Role | Contribution |
+| --- | --- |
+| Project Owner | Operated the demonstration, described where the design interfered with work, approved successive trade-offs, and gave interim confirmations and final acceptance. |
+| Technical Advisor | Helped translate product feedback into reviewable changes and independently checked the candidate evidence and the final presentation increment. |
+| Engineering Execution Agent | Implemented and selectively reversed layout and typography settings, ran the native demonstrations and regressions, and retained the before-and-after evidence. |
+
 [D3 stage case](d3-alert-service-and-daily-review.md) · [Engineering assurance](d3-independent-review-and-assurance.md)
