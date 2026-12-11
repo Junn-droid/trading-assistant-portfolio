@@ -37,6 +37,7 @@ The targeted and integration checks overlap with the full regression. [Read the 
 | Evidence | Result and scope |
 | --- | --- |
 | Native Windows synthetic regression | 175 checks passed on the underlying engineering candidate. The final display-only increment passed targeted checks at two scale settings and a focused independent review. |
+| High-DPI targeted verification | 24 checks passed with one deselected on the independently reviewed engineering candidate. This coverage overlaps the regression evidence. The final display-only increment was verified separately at two scaling settings. |
 | Historical data and migration | A synthetic data store created with the prior program was upgraded. Historical records and recovery protections were checked, including interrupted and completed upgrades. |
 | Independent review | Four findings are tracked with corrections and retests. The final targeted condition was cleared after deterministic reproduction and independent re-review. |
 | Owner acceptance and release | Accepted with follow-up. The authorized internal release and updated baselines were independently verified. |

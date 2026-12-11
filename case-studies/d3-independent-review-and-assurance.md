@@ -8,7 +8,7 @@ The original candidate met the contract then in effect. During a demonstration, 
 
 | Finding | Correction and applicable verification |
 | --- | --- |
-| Evidence of actual notification presentation | Moved confirmation to the native presentation boundary. Tests exercised timing, interruptions and recovery. |
+| Evidence of actual notification presentation | Captured presentation evidence at the native rendering boundary and verified its subsequent durable confirmation. Tests exercised timing, interruptions and recovery. |
 | Manual action after the original presentation condition expired | Preserved a valid confirmed manual action while rechecking its original context. Tests exercised stale context rejection and valid action after expiry. |
 | Normal shutdown with presentation evidence awaiting confirmation | Completed the pending confirmation through the normal shutdown path. Reproduced the lost confirmation on the original candidate and retested the correction. |
 | Concurrent replacement of accepted display-capacity evidence | Reproduced the lost evidence with controlled scheduling. Updated consumption ordering while keeping resource use bounded. Focused retests covered expiry, configuration changes, interruptions and backlog. |
@@ -27,6 +27,8 @@ A window stopped responding during an isolated benchmark. Controlled reproductio
 | Review filter latency, P95 | 182.56 ms | 124.24 ms |
 | Private memory after sustained input and filtering | 38.65 MiB | 49.14 MiB |
 
-The measurements come from a bounded comparison during D3, in a synthetic workload on one Windows host. The memory increase remains part of the record alongside latency and CPU improvements. The results describe that comparison rather than establish system-wide performance. Sustained usage, physical display transitions and target-device conditions remain follow-up.
+The measurements come from a bounded comparison during D3, in a synthetic workload on one Windows host. The memory increase remains part of the record alongside latency and CPU improvements.
+
+A separate paced test let the interface finish deferred cleanup between filter changes. Private memory measured 38.14 MiB before the revision and 37.87 MiB after it. The pacing differed from the concentrated workload above. Long-duration memory behavior, physical display transitions and target-device conditions remain follow-up. Recovery tests also leave open whether visual delivery occurs exactly once under all abrupt interruption conditions.
 
 [D3 stage case](d3-alert-service-and-daily-review.md) · [Evidence and milestones](../docs/evidence-and-milestones.md)
